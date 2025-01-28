@@ -1,0 +1,164 @@
+.MMM-Sjostadstrafiken {
+    font-family: "Roboto Condensed", Arial, sans-serif;
+    color: #fff;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.MMM-Sjostadstrafiken .timetable {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.MMM-Sjostadstrafiken .title-section {
+    margin-bottom: 10px;
+    text-align: left;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.MMM-Sjostadstrafiken .title {
+    font-size: 22px;
+    font-weight: normal;
+    color: #fff;
+}
+
+.MMM-Sjostadstrafiken .boat-icon {
+    width: 40px;
+    height: 40px;
+    mask-image: url('icons/boat.svg');
+    -webkit-mask-image: url('icons/boat.svg');
+    background-color: #fff;
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.MMM-Sjostadstrafiken .departures-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.MMM-Sjostadstrafiken .row {
+    display: flex;
+    align-items: center;
+    padding: 3px 15px;
+    min-height: 22px;
+    gap: 8px;
+    position: relative;
+}
+
+.MMM-Sjostadstrafiken .stop {
+    min-width: 140px;
+    text-align: left;
+    font-size: 16px;
+    color: #fff;
+    flex-shrink: 0;
+    padding-right: 8px;
+}
+
+.MMM-Sjostadstrafiken .times {
+    display: flex;
+    gap: 12px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-bottom: 4px;
+}
+
+.MMM-Sjostadstrafiken .times::-webkit-scrollbar {
+    display: none;
+}
+
+.MMM-Sjostadstrafiken .times span {
+    min-width: 45px;
+    text-align: center;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.MMM-Sjostadstrafiken .highlight-stop {
+    position: relative;
+}
+
+.MMM-Sjostadstrafiken .highlight-stop::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background-color: #00ff00;
+    border-radius: 2px;
+}
+
+.MMM-Sjostadstrafiken .tomorrow-time {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.MMM-Sjostadstrafiken .highlight-green {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #00ff00;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+.MMM-Sjostadstrafiken .highlight-yellow {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #ffff00;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(255, 255, 0, 0.3);
+}
+
+.MMM-Sjostadstrafiken .notification {
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    font-style: italic;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.MMM-Sjostadstrafiken .notification.error {
+    background-color: rgba(255, 0, 0, 0.1);
+    border-left: 4px solid #ff0000;
+    color: #ff5555;
+}
+
+@media screen and (max-width: 480px) {
+    .MMM-Sjostadstrafiken .times {
+        gap: 8px;
+    }
+
+    .MMM-Sjostadstrafiken .times span {
+        min-width: 40px;
+        font-size: 14px;
+    }
+
+    .MMM-Sjostadstrafiken .stop {
+        min-width: 120px;
+        font-size: 14px;
+    }
+
+    .MMM-Sjostadstrafiken .title {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "MMM-Sjostadstrafiken",
+  "version": "1.0.0",
+  "description": "MagicMirror² module for Sjöstadstrafiken boat schedules",
+  "main": "MMM-Sjostadstrafiken.js",
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/MMM-Sjostadstrafiken.git"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/MMM-Sjostadstrafiken/issues"
+  },
+  "homepage": "https://github.com/yourusername/MMM-Sjostadstrafiken#readme"
+}
